@@ -1,0 +1,10 @@
+
+streamlit
+openai
+chromadb
+sentence-transformers
+pypdf
+pandas
+plotly
+python-dotenv
+pytest
